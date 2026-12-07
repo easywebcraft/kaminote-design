@@ -72,7 +72,7 @@ h1,h2,h3,p{margin:0}
   background:linear-gradient(100deg,#f8b478,#f19a4d);color:#fff;font-weight:700;font-size:16px;letter-spacing:.04em;
   box-shadow:0 6px 16px rgba(239,114,86,.32)}
 .cta-pill:hover{filter:brightness(1.05)}
-.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:16px;cursor:pointer;font-family:inherit}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;cursor:pointer;font-family:inherit}
 
 /* ---- 左の縦レール ---- */
 .rail{position:fixed;left:18px;top:52%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;align-items:center;gap:18px}
@@ -341,7 +341,7 @@ html:not([lang="ja"]) .hero-copy .l1,
 html:not([lang="ja"]) .hero-copy .l2,
 html:not([lang="ja"]) .sec-head h2{letter-spacing:.01em}
 .lang{display:flex;gap:4px;flex:none;align-items:center}
-.lang button{font-family:inherit;font-size:13.5px;font-weight:700;line-height:1;cursor:pointer;
+.lang button{font-family:inherit;font-size:11.5px;font-weight:700;line-height:1;cursor:pointer;
   padding:7px 10px;border-radius:999px;border:1.4px solid var(--line);background:transparent;
   color:var(--blue-d);white-space:nowrap}
 .lang button:hover{background:var(--blue-soft)}
@@ -351,7 +351,7 @@ html:not([lang="ja"]) .sec-head h2{letter-spacing:.01em}
   .lang .lg{display:none}
   .lang .sm{display:inline}
   .lang{gap:3px}
-  .lang button{font-size:13.5px;padding:6px 8px;border-width:1.2px}
+  .lang button{font-size:11px;padding:6px 8px;border-width:1.2px}
 }
 
 /* ---- スマホのメニュー（ハンバーガーを押したとき） ----
@@ -525,7 +525,7 @@ html:not([lang="ja"]) .gnav{gap:12px}
    園名の隣に取り残されて、メニューとのあいだに大きな空きができる。 */
 .lang{position:relative;flex:none;margin-left:auto}
 .gnav{margin-left:0}
-.lang-btn{display:inline-flex;align-items:center;gap:6px;font-family:inherit;font-size:13.5px;font-weight:700;
+.lang-btn{display:inline-flex;align-items:center;gap:6px;font-family:inherit;font-size:12px;font-weight:700;
   line-height:1;cursor:pointer;padding:8px 12px;border-radius:999px;border:1.4px solid var(--line,#e2ddd5);
   background:transparent;color:inherit;white-space:nowrap}
 .lang-btn svg{width:15px;height:15px;flex:none}
@@ -557,10 +557,10 @@ html:not([lang="ja"]) .gnav{gap:12px}
   .brand{gap:9px}
   .brand .mark{height:34px}
   .brand .corp,.brand .en{display:none}
-  .brand .name,.brand .nm,.logo .nm{font-size:16px;letter-spacing:.06em}
-  .lang-btn{font-size:13.5px;padding:7px 10px;gap:5px;border-width:1.2px}
+  .brand .name,.brand .nm,.logo .nm{font-size:15px;letter-spacing:.06em}
+  .lang-btn{font-size:11px;padding:7px 10px;gap:5px;border-width:1.2px}
   .lang-btn svg{width:14px;height:14px}
-  .burger{padding:7px 10px;font-size:13.5px}
+  .burger{padding:7px 10px;font-size:13px}
 }
 
 /* 360〜375px の端末では 390px よりさらに 30px ほど足りない。もう一段詰める。 */
@@ -568,9 +568,9 @@ html:not([lang="ja"]) .gnav{gap:12px}
   .head-in{gap:8px;padding:8px 10px}
   .brand{gap:8px}
   .brand .mark{height:30px}
-  .brand .name,.brand .nm,.logo .nm{font-size:13.5px;letter-spacing:.03em}
+  .brand .name,.brand .nm,.logo .nm{font-size:13px;letter-spacing:.03em}
   .lang-btn{font-size:10.5px;padding:6px 9px;gap:4px}
-  .burger{padding:6px 9px;font-size:13.5px}
+  .burger{padding:6px 9px;font-size:12px}
 }
 
 /* ============================================================

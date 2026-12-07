@@ -143,7 +143,7 @@
 .life-soft .life-hero h1 { font-size: clamp(28px, 3.1vw, 42px); letter-spacing: .06em; line-height: 1.55; }
 .life-soft .life-hero h1 .ls-hl { color: var(--ls-coral); font-style: normal; }
 .life-soft .life-eyebrow { color: var(--ls-sub); font-family: var(--ls-round); }
-.ls-hand-copy { position: absolute; z-index: 3; right: 6%; top: 46px; margin: 0; font-family: var(--ls-round); font-size: 15px; line-height: 1.9; letter-spacing: .1em; color: #4d5a6c; transform: rotate(-8deg); text-shadow: 0 0 10px #fff, 0 0 4px #fff; }
+.ls-hand-copy { position: absolute; z-index: 3; right: 6%; top: 46px; margin: 0; font-family: var(--ls-round); font-size: 16px; line-height: 1.9; letter-spacing: .1em; color: #4d5a6c; transform: rotate(-8deg); text-shadow: 0 0 10px #fff, 0 0 4px #fff; }
 .life-soft .life-jumps a { font-family: var(--ls-round); font-weight: 700; }
 
 /* ---------- ② 毎日を支える3つのこと ---------- */

@@ -31,8 +31,8 @@
 .soft .soft-title::after { content: ""; display: block; width: 28px; height: 3px; margin: 12px auto 0; border-radius: 2px; background: #e9cbb8; }
 .soft-title .leaf { display: inline-block; width: 22px; height: 22px; vertical-align: -3px; margin: 0 10px; background: url(img/soft/leaf-small.webp) center / contain no-repeat; }
 .soft-deco { position: absolute; pointer-events: none; background: center / contain no-repeat; }
-.soft-arrow { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #fff; color: var(--s-coral); font-size: 14px; box-shadow: 0 2px 6px rgba(47, 60, 79, .08); transition: transform .3s; }
-.soft-link { color: var(--s-coral-d); font-weight: 700; font-size: 14px; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+.soft-arrow { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #fff; color: var(--s-coral); font-size: 16px; box-shadow: 0 2px 6px rgba(47, 60, 79, .08); transition: transform .3s; }
+.soft-link { color: var(--s-coral-d); font-weight: 700; font-size: 16px; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
 .soft-link:hover { opacity: .75; }
 .soft-btn { display: inline-flex; align-items: center; gap: 14px; padding: 16px 40px; border-radius: 999px; background: linear-gradient(90deg, #f37a69, #ee6656); color: #fff; font-weight: 700; letter-spacing: .08em; text-decoration: none; box-shadow: 0 8px 18px rgba(238, 102, 86, .28); transition: transform .3s, box-shadow .3s; }
 .soft-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 22px rgba(238, 102, 86, .34); }
@@ -51,15 +51,15 @@
 .soft-news { display: grid; grid-template-columns: 170px 1fr auto; align-items: center; gap: 28px; margin-top: 36px; padding: 18px 28px; border-radius: 18px; background: var(--s-butter); }
 .soft-news-head { display: flex; align-items: center; gap: 12px; }
 .soft-news-head h2 { margin: 0; font-family: var(--s-round); font-size: 18px; letter-spacing: .08em; line-height: 1.3; }
-.soft-news-head h2 small { display: block; font-size: 11px; letter-spacing: .16em; color: var(--s-sub); font-family: "Baloo 2", sans-serif; }
+.soft-news-head h2 small { display: block; font-size: 13.5px; letter-spacing: .16em; color: var(--s-sub); font-family: "Baloo 2", sans-serif; }
 .soft-news-head img { width: 38px; height: auto; }
 .soft-news ul { list-style: none; margin: 0; padding: 6px 20px; background: #fff; border-radius: 12px; }
 .soft-news li + li { border-top: 1px solid #f3ece0; }
 .soft-news ul a { display: grid; grid-template-columns: 100px 1fr 16px; gap: 16px; align-items: center; padding: 9px 0; color: var(--s-ink); text-decoration: none; font-size: 13.5px; }
-.soft-news ul a time { color: var(--s-sub); font-size: 12.5px; letter-spacing: .04em; }
+.soft-news ul a time { color: var(--s-sub); font-size: 13.5px; letter-spacing: .04em; }
 .soft-news ul a::after { content: "→"; color: var(--s-coral); }
 .soft-news ul a:hover span { color: var(--s-coral-d); }
-.soft-news-note { margin: 8px 0 0; text-align: right; font-size: 11.5px; color: #8a93a0; }
+.soft-news-note { margin: 8px 0 0; text-align: right; font-size: 13.5px; color: #8a93a0; }
 
 /* ③ 3つの理由 */
 .soft-reasons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 30px; }
@@ -67,7 +67,7 @@
 .soft-reason:nth-child(1) { background: linear-gradient(160deg, #fdf3ec, #fbece4); }
 .soft-reason:nth-child(2) { background: linear-gradient(160deg, #eef6fc, #e6f1fa); }
 .soft-reason:nth-child(3) { background: linear-gradient(160deg, #f2f8ec, #ecf4e5); }
-.soft-reason .num { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; font-family: "Baloo 2", sans-serif; font-size: 14px; font-weight: 600; color: #fff; }
+.soft-reason .num { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; font-family: "Baloo 2", sans-serif; font-size: 16px; font-weight: 600; color: #fff; }
 .soft-reason:nth-child(1) .num { background: #f1a28f; }
 .soft-reason:nth-child(2) .num { background: #8cc0e3; }
 .soft-reason:nth-child(3) .num { background: #a4c98f; }
@@ -83,15 +83,15 @@
 .soft-day-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: center; margin-top: 30px; }
 .soft-tl { list-style: none; margin: 0; padding: 0 0 0 4px; position: relative; }
 .soft-tl::before { content: ""; position: absolute; left: 9px; top: 12px; bottom: 12px; width: 2px; background: #f4b3a6; }
-.soft-tl li { display: grid; grid-template-columns: 22px 66px 104px 1fr; align-items: center; gap: 10px; padding: 7px 0; font-size: 14px; }
+.soft-tl li { display: grid; grid-template-columns: 22px 66px 104px 1fr; align-items: center; gap: 10px; padding: 7px 0; font-size: 16px; }
 .soft-tl li::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--s-coral); box-shadow: 0 0 0 4px var(--s-cream-2); position: relative; left: 0; }
-.soft-tl time { justify-self: start; padding: 3px 10px; border-radius: 999px; background: var(--s-coral-soft); color: var(--s-coral-d); font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 14px; }
+.soft-tl time { justify-self: start; padding: 3px 10px; border-radius: 999px; background: var(--s-coral-soft); color: var(--s-coral-d); font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 16px; }
 .soft-tl b { font-family: var(--s-round); letter-spacing: .04em; }
 .soft-tl span { color: var(--s-sub); font-size: 13.5px; }
-.soft-tl-note { margin: 12px 0 0 36px; font-size: 11.5px; color: #8a93a0; }
+.soft-tl-note { margin: 12px 0 0 36px; font-size: 13.5px; color: #8a93a0; }
 .soft-day-photo { position: relative; margin: 0; }
 .soft-day-photo img { display: block; width: 100%; aspect-ratio: 5 / 4; object-fit: cover; border-radius: 46% 54% 42% 58% / 52% 44% 56% 48%; }
-.soft-day-photo figcaption { position: absolute; right: -6px; top: -14px; padding: 20px 26px; border-radius: 50% 50% 46% 54% / 56% 50% 50% 44%; background: rgba(255, 255, 255, .92); font-family: var(--s-round); font-size: 14px; line-height: 1.8; letter-spacing: .06em; text-align: center; transform: rotate(-6deg); box-shadow: 0 6px 16px rgba(47, 60, 79, .06); }
+.soft-day-photo figcaption { position: absolute; right: -6px; top: -14px; padding: 20px 26px; border-radius: 50% 50% 46% 54% / 56% 50% 50% 44%; background: rgba(255, 255, 255, .92); font-family: var(--s-round); font-size: 16px; line-height: 1.8; letter-spacing: .06em; text-align: center; transform: rotate(-6deg); box-shadow: 0 6px 16px rgba(47, 60, 79, .06); }
 .soft-day .soft-deco.d1 { left: 46%; bottom: -18px; width: 60px; height: 110px; background-image: url(img/soft/flower-tall.webp); }
 .soft-day .soft-deco.d2 { right: -40px; top: 16px; width: 70px; height: 70px; background-image: url(img/soft/sun.webp); }
 
@@ -104,7 +104,7 @@
 .soft-gate:nth-child(4) { background: var(--s-mint); }
 .soft-gate img { height: 78px; width: auto; }
 .soft-gate h3 { margin: 12px 0 0; font-family: var(--s-round); font-size: 17px; letter-spacing: .06em; }
-.soft-gate p { margin: 8px 0 0; font-size: 12.5px; line-height: 1.8; color: var(--s-sub); }
+.soft-gate p { margin: 8px 0 0; font-size: 13.5px; line-height: 1.8; color: var(--s-sub); }
 .soft-gate .soft-arrow { position: absolute; right: 14px; bottom: 12px; }
 .soft-gate:hover { transform: translateY(-4px); box-shadow: 0 10px 22px rgba(47, 60, 79, .1); }
 .soft-gate:hover .soft-arrow { transform: translateX(3px); }
@@ -113,11 +113,11 @@
 .soft-faq { display: grid; grid-template-columns: 300px 1fr; gap: 40px; align-items: start; }
 .soft-faq-head { position: relative; text-align: center; padding-top: 14px; }
 .soft-faq-head h2 { margin: 0; font-family: var(--s-round); font-size: clamp(21px, 2.1vw, 27px); letter-spacing: .1em; }
-.soft-faq-head small { display: block; margin-top: 6px; color: var(--s-coral); font-family: "Baloo 2", sans-serif; font-size: 13px; letter-spacing: .16em; }
+.soft-faq-head small { display: block; margin-top: 6px; color: var(--s-coral); font-family: "Baloo 2", sans-serif; font-size: 13.5px; letter-spacing: .16em; }
 .soft-faq-head .soft-deco { left: 6px; top: 0; width: 46px; height: 84px; background-image: url(img/soft/leaf-small.webp); }
 .soft-faq-list { border: 1px solid var(--s-line); border-radius: 14px; background: #fff; }
 .soft-faq-list details + details { border-top: 1px solid var(--s-line); }
-.soft-faq-list summary { list-style: none; display: flex; justify-content: space-between; gap: 16px; padding: 15px 22px; cursor: pointer; font-size: 14.5px; }
+.soft-faq-list summary { list-style: none; display: flex; justify-content: space-between; gap: 16px; padding: 15px 22px; cursor: pointer; font-size: 16px; }
 .soft-faq-list summary::-webkit-details-marker { display: none; }
 .soft-faq-list summary::after { content: "+"; color: var(--s-coral); font-size: 20px; line-height: 1; transition: transform .25s; }
 .soft-faq-list details[open] summary::after { transform: rotate(45deg); }
@@ -132,7 +132,7 @@
 .soft-visit-tx { text-align: center; }
 .soft-visit-tx h2 span { display: inline-block; }
 .soft-visit-tx h2 { margin: 0; font-family: var(--s-round); font-size: clamp(20px, 2vw, 25px); letter-spacing: .08em; line-height: 1.6; }
-.soft-visit-tx p { margin: 14px 0 26px; font-size: 14px; line-height: 1.9; color: var(--s-sub); }
+.soft-visit-tx p { margin: 14px 0 26px; font-size: 16px; line-height: 1.9; color: var(--s-sub); }
 .soft-visit-art { height: 220px; background: url(img/soft/branch.webp) center / contain no-repeat; }
 
 /* ⑧ フッター */
@@ -141,10 +141,10 @@
 .soft-footer .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--s-ink); }
 .soft-footer .brand img { width: 52px; height: auto; }
 .soft-footer .brand span { font-family: var(--s-round); font-weight: 700; font-size: 19px; letter-spacing: .06em; }
-.soft-footer nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 26px; font-size: 13px; }
+.soft-footer nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 26px; font-size: 13.5px; }
 .soft-footer nav a { color: var(--s-ink); text-decoration: none; }
 .soft-footer nav a:hover { color: var(--s-coral-d); }
-.soft-footer-sub { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 14px; border-top: 1px solid #f3ece0; font-size: 12px; color: var(--s-sub); }
+.soft-footer-sub { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 14px; border-top: 1px solid #f3ece0; font-size: 13.5px; color: var(--s-sub); }
 .soft-footer-sub a { color: var(--s-sub); }
 
 /* スマホ・タブレット */
@@ -168,8 +168,8 @@
   .soft-point + .soft-point { border-left: 0; border-top: 1px solid var(--s-line); }
   .soft-point img { grid-row: span 3; height: 58px; max-width: 76px; object-fit: contain; margin: 0; }
   .soft-point b { font-size: 18px; }
-  .soft-point strong { font-size: 15px; }
-  .soft-point p { margin-top: 4px; font-size: 12.5px; }
+  .soft-point strong { font-size: 16px; }
+  .soft-point p { margin-top: 4px; font-size: 13.5px; }
   .soft-news { grid-template-columns: 1fr; gap: 12px; padding: 16px; }
   .soft-news ul { padding: 4px 14px; }
   .soft-news ul a { grid-template-columns: 1fr 14px; gap: 2px 10px; }
@@ -182,15 +182,15 @@
   .soft-day { padding-block: 48px 52px; }
   .soft-tl li { grid-template-columns: 22px 58px 1fr; gap: 2px 8px; }
   .soft-tl li span { grid-column: 3; }
-  .soft-tl time { font-size: 13px; padding: 2px 8px; }
+  .soft-tl time { font-size: 13.5px; padding: 2px 8px; }
   .soft-tl-note { margin-left: 30px; }
-  .soft-day-photo figcaption { right: 4px; top: -18px; padding: 14px 18px; font-size: 12.5px; }
+  .soft-day-photo figcaption { right: 4px; top: -18px; padding: 14px 18px; font-size: 13.5px; }
   .soft-gates { gap: 12px; }
   .soft-gate { padding: 18px 12px 40px; }
   .soft-gate img { height: 60px; }
-  .soft-gate h3 { font-size: 15px; }
-  .soft-gate p { font-size: 12px; }
-  .soft-faq-list summary { padding: 14px 16px; font-size: 14px; }
+  .soft-gate h3 { font-size: 16px; }
+  .soft-gate p { font-size: 13.5px; }
+  .soft-faq-list summary { padding: 14px 16px; font-size: 16px; }
   .soft-faq-list .ans { padding: 0 16px 14px; }
   .soft-visit { padding-block: 56px 48px; }
   .soft-footer-in { grid-template-columns: 1fr; }
@@ -201,7 +201,7 @@
 }
 
 /* フッター：他のページ（園での生活・入園案内）と同じ中身と明るい見た目にそろえた（2026-10-12）。上の .soft-footer は今は使っていない */
-.soft-photo-note { margin: 0; padding: 10px 24px; text-align: right; font-size: 12px; color: var(--s-sub); background: var(--s-cream, #fffaf2); }
+.soft-photo-note { margin: 0; padding: 10px 24px; text-align: right; font-size: 13.5px; color: var(--s-sub); background: var(--s-cream, #fffaf2); }
 .home-page .foot { background: #fff; color: #2f3c4f; border-top: 1px solid #efe4d3; }
 .home-page .foot a, .home-page .foot h4, .home-page .foot .name { color: #2f3c4f; }
 .home-page .foot .foot-addr, .home-page .foot .en, .home-page .foot .copy span { color: #5d6878; }

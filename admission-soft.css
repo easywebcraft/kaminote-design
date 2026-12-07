@@ -34,11 +34,11 @@
 .as-hero { position: relative; overflow: hidden; background: linear-gradient(180deg, #e8f4fb 0%, #f3f9fc 60%, var(--ls-cream) 100%); padding: 40px 0 70px; }
 .as-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 46px; background: var(--ls-cream); z-index: 1; clip-path: path("M0 46V26C220 6 420 36 640 22C900 4 1100 34 1360 18C1700 0 2100 30 3000 12V46Z"); }
 .as-hero-in { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; min-height: 380px; }
-.as-eyebrow { margin: 0 0 8px; font-family: "Baloo 2", sans-serif; font-weight: 600; letter-spacing: .2em; color: var(--ls-coral); font-size: 14px; }
+.as-eyebrow { margin: 0 0 8px; font-family: "Baloo 2", sans-serif; font-weight: 600; letter-spacing: .2em; color: var(--ls-coral); font-size: 16px; }
 .as-hero h1 { margin: 0; font-size: clamp(28px, 3.1vw, 40px); letter-spacing: .08em; line-height: 1.4; }
 .as-hero-sub { margin: 10px 0 18px; font-family: var(--ls-round); font-weight: 700; font-size: clamp(17px, 1.7vw, 21px); letter-spacing: .08em; color: var(--ls-sub); }
 .as-hero-sub em { font-style: normal; color: var(--ls-coral); }
-.as-lead { margin: 0 0 22px; color: var(--ls-sub); line-height: 1.9; font-size: 15px; }
+.as-lead { margin: 0 0 22px; color: var(--ls-sub); line-height: 1.9; font-size: 16px; }
 .as-jumps { display: flex; flex-wrap: wrap; gap: 8px; }
 .as-jumps a { display: inline-block; padding: 7px 16px; border-radius: 999px; background: #fff; border: 1.5px solid #d7e3ec; color: var(--ls-ink); font-family: var(--ls-round); font-weight: 700; font-size: 13.5px; text-decoration: none; }
 .as-jumps a:hover { border-color: var(--ls-coral); color: var(--ls-coral); }
@@ -52,25 +52,25 @@
 .as-card.coral { border-color: #f6c9bf; background: linear-gradient(180deg, #fff 0%, #fff 70%, #fdf3ef 100%); }
 .as-card.blue { border-color: #c6e0ef; background: linear-gradient(180deg, #fff 0%, #fff 70%, #eef6fb 100%); }
 .as-card-art { margin-bottom: 8px; }
-.as-tag { display: inline-block; align-self: center; padding: 4px 14px; border-radius: 999px; font-family: var(--ls-round); font-weight: 700; font-size: 13px; letter-spacing: .06em; color: #fff; background: var(--ls-coral); }
+.as-tag { display: inline-block; align-self: center; padding: 4px 14px; border-radius: 999px; font-family: var(--ls-round); font-weight: 700; font-size: 13.5px; letter-spacing: .06em; color: #fff; background: var(--ls-coral); }
 .as-card.blue .as-tag, .as-tag.blue { background: var(--as-blue-d); }
 .as-card h3 { margin: 10px 0 16px; text-align: center; font-size: 22px; letter-spacing: .08em; }
 .as-checks { list-style: none; margin: 0 0 18px; padding: 0; }
-.as-checks li { position: relative; padding: 6px 0 6px 32px; font-size: 15px; line-height: 1.7; }
+.as-checks li { position: relative; padding: 6px 0 6px 32px; font-size: 16px; line-height: 1.7; }
 .as-check { position: absolute; left: 0; top: 9px; width: 22px; height: 22px; border-radius: 50%; background: var(--ls-coral-soft); }
 .as-check::after { content: ""; position: absolute; left: 7px; top: 4px; width: 6px; height: 11px; border: solid var(--ls-coral); border-width: 0 2.5px 2.5px 0; transform: rotate(40deg); }
 .as-card.blue .as-check { background: #e2f0f8; }
 .as-card.blue .as-check::after { border-color: var(--as-blue-d); }
 .as-fee { margin: 0 0 22px; padding: 16px 18px; border-radius: 16px; background: #fdf8ee; }
 .as-card.blue .as-fee { background: #f1f7fb; }
-.as-fee-t { margin: 0 0 8px; font-family: var(--ls-round); font-weight: 700; font-size: 14px; color: var(--ls-sub); }
+.as-fee-t { margin: 0 0 8px; font-family: var(--ls-round); font-weight: 700; font-size: 16px; color: var(--ls-sub); }
 .as-fee dl { margin: 0; }
 .as-fee dl div { display: flex; justify-content: space-between; align-items: baseline; padding: 6px 0; border-top: 1px dashed #e7dac4; }
 .as-fee dl div:first-child { border-top: 0; }
-.as-fee dt { font-size: 14.5px; }
+.as-fee dt { font-size: 16px; }
 .as-fee dd { margin: 0; font-family: var(--ls-round); font-weight: 700; font-size: 18px; color: var(--ls-coral); }
-.as-fee-note { margin: 0; font-size: 14.5px; line-height: 1.8; }
-.as-btn { margin-top: auto; display: block; text-align: center; padding: 14px 20px; border-radius: 999px; font-family: var(--ls-round); font-weight: 700; font-size: 15px; letter-spacing: .04em; text-decoration: none; color: #fff; background: linear-gradient(90deg, #f37a69, #ee6656); box-shadow: 0 8px 18px rgba(238, 102, 86, .24); }
+.as-fee-note { margin: 0; font-size: 16px; line-height: 1.8; }
+.as-btn { margin-top: auto; display: block; text-align: center; padding: 14px 20px; border-radius: 999px; font-family: var(--ls-round); font-weight: 700; font-size: 16px; letter-spacing: .04em; text-decoration: none; color: #fff; background: linear-gradient(90deg, #f37a69, #ee6656); box-shadow: 0 8px 18px rgba(238, 102, 86, .24); }
 .as-btn.outline { color: var(--as-blue-d); background: #fff; border: 2px solid var(--as-blue-d); box-shadow: none; }
 .as-btn:hover { opacity: .88; }
 
@@ -87,7 +87,7 @@
 .as-num { position: absolute; left: 14px; top: 12px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-family: "Baloo 2", sans-serif; font-weight: 700; color: #fff; background: var(--ls-coral); }
 .as-flow-row:last-child .as-num { background: var(--as-blue-d); }
 .as-step-art { margin-bottom: 6px; }
-.as-step-t { display: block; font-family: var(--ls-round); font-weight: 700; font-size: 15.5px; letter-spacing: .04em; }
+.as-step-t { display: block; font-family: var(--ls-round); font-weight: 700; font-size: 16px; letter-spacing: .04em; }
 
 /* ---------- 一時預かり ---------- */
 .as-temp { padding-top: 64px; }
@@ -98,7 +98,7 @@
 .as-temp-list li { padding: 16px 12px; border-radius: 18px; background: #fff; text-align: center; }
 .as-mini { position: relative; display: block; width: 46px; height: 44px; margin: 0 auto 6px; }
 .as-mini i { position: absolute; display: block; }
-.as-t-label { display: block; font-size: 13px; color: var(--ls-sub); font-family: var(--ls-round); font-weight: 700; }
+.as-t-label { display: block; font-size: 13.5px; color: var(--ls-sub); font-family: var(--ls-round); font-weight: 700; }
 .as-t-val { display: block; margin-top: 4px; font-family: var(--ls-round); font-weight: 700; font-size: 16px; line-height: 1.5; }
 
 /* ---------- よくあるご質問 ---------- */
@@ -113,7 +113,7 @@
 .as-faq-item summary b::after { transform: rotate(90deg); transition: transform .2s; }
 .as-faq-item[open] summary b::after { transform: rotate(0); }
 .as-faq-a { display: flex; gap: 14px; padding: 0 22px 20px; }
-.as-faq-a p { margin: 4px 0 0; line-height: 1.9; font-size: 15px; }
+.as-faq-a p { margin: 4px 0 0; line-height: 1.9; font-size: 16px; }
 .as-more { margin: 22px 0 0; text-align: center; }
 .as-more a { font-family: var(--ls-round); font-weight: 700; color: var(--ls-coral); text-decoration: none; }
 
@@ -189,8 +189,8 @@
   .as-temp-art { transform: none; margin-bottom: 0; }
   .as-temp-list { gap: 10px; }
   .as-temp-list li { padding: 12px 6px; }
-  .as-t-val { font-size: 14.5px; }
-  .as-faq-item summary { padding: 16px; font-size: 15px; }
+  .as-t-val { font-size: 16px; }
+  .as-faq-item summary { padding: 16px; font-size: 16px; }
   .as-faq-a { padding: 0 16px 18px; }
   .as-visit-btn { padding: 15px 28px; font-size: 16px; }
   .as-visit-sun { display: none; }

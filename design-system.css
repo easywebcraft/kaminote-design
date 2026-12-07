@@ -37,9 +37,13 @@ body.v2 :is(.pk-over, .ag-over-c, .nw-over, .pz-over, .ag-head small, .nw-head s
 body.v2 main :is(h2, h3):not(.page-fv *):not(.hero *),
 body.v2 > section :is(h2, h3):not(.page-fv *):not(.hero *) { color: var(--ds-ink) !important; }
 body.v2 :is(main, body > section) :is(p, li, dd, td, .ans, .d):not(.page-fv *):not(.hero *):not(.foot *) { color: var(--ds-sub); }
-/* 本文（説明の文章）は15px以上に。札・注記・小見出し・数字などは除く */
+/* 本文（説明の文章）は16px以上に。札・注記・小見出し・数字などは除く */
 body.v2 :is(main, body > section) :is(p, li, dd, .ans, .d, .faq-answer p):not(.page-fv *):not(.hero *):not(.foot *):not([class*="note"]):not([class*="fine"]):not([class*="crumb"]):not([class*="tag"]):not([class*="eyebrow"]):not([class*="kicker"]):not([class*="over"]):not([class*="type"]):not([class*="cap"]):not([class*="count"]):not(.site-note):not(.pk-stats li):not(.ag-fee-tiles li):not(.bj-summary li):not(.as-temp-list li):not(.nw-tabs *):not(.nw-card-meta):not(.pk-hand):not(.nw-hand) {
-  font-size: max(15px, 1em) !important; line-height: 1.95;
+  font-size: max(16px, 1em) !important; line-height: 1.95;
+}
+/* パソコンの画面では、書体が小さく見えるぶん本文を17pxに */
+@media (min-width: 900px) {
+  body.v2 :is(main, body > section) :is(p, li, dd, .ans, .d, .faq-answer p):not(.page-fv *):not(.hero *):not(.foot *):not([class*="note"]):not([class*="fine"]):not([class*="crumb"]):not([class*="tag"]):not([class*="eyebrow"]):not([class*="kicker"]):not([class*="over"]):not([class*="type"]):not([class*="cap"]):not([class*="count"]):not(.site-note):not(.pk-stats li):not(.ag-fee-tiles li):not(.bj-summary li):not(.as-temp-list li):not(.nw-tabs *):not(.nw-card-meta):not(.pk-hand):not(.nw-hand) { font-size: max(17px, 1em) !important; }
 }
 body.v2 .site-note { color: var(--ds-mute); }
 
@@ -139,7 +143,7 @@ body.v2 .soft-day::before, body.v2 .soft-day::after { background: var(--ds-cream
 body.v2 .soft-tl::before { background: #b9cdb9 !important; }
 body.v2 .soft-tl li::before { background: var(--ds-green) !important; box-shadow: 0 0 0 4px var(--ds-green-bg) !important; }
 body.v2 .soft-tl time { background: #fff !important; color: var(--ds-green-d) !important; }
-body.v2 .soft-tl span { font-size: 14.5px !important; color: var(--ds-sub) !important; }
+body.v2 .soft-tl span { font-size: 16px !important; color: var(--ds-sub) !important; }
 body.v2 .soft-day-photo figcaption { display: none !important; }
 body.v2 .soft-faq-head small { color: var(--ds-mute) !important; }
 
@@ -256,7 +260,7 @@ body.v2 .ag-faq-item, body.v2 .ag-faq-list { border-color: var(--ds-line) !impor
 .policy-page .policy-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .policy-page .policy-visual .policy-process { grid-template-columns: 1fr 18px 1fr 18px 1fr; gap: 6px; }
 .policy-page .policy-visual .policy-process-step { aspect-ratio: auto; flex-direction: row-reverse; justify-content: center; gap: 8px; padding: 10px 8px; border-radius: 14px; box-shadow: 0 3px 12px rgba(60, 70, 50, .06); }
-.policy-page .policy-visual .policy-process-step small { margin: 0; font-size: 13px; }
+.policy-page .policy-visual .policy-process-step small { margin: 0; font-size: 13.5px; }
 .policy-page .policy-visual .policy-process-step .ds-ic--md { width: 36px; height: 36px; padding: 8px; }
 .policy-page .policy-process > b { color: var(--ds-green) !important; font-size: 18px; text-align: center; }
 @media (max-width: 700px) {

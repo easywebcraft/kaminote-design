@@ -58,7 +58,7 @@ html body.v2 .pk-access-card.sun .ds-ic { color: var(--hog) !important; }
 html body.v2 .ag-fee-box.sun { background: var(--hog-bg); display: flex; flex-direction: column; }
 html body.v2 .ag-fee-box.sun .ag-fee-tiles { grid-template-columns: 1fr; }
 html body.v2 .ag-fee-box.sun .ag-fee-tiles .lbl { color: var(--hog-d) !important; }
-html body.v2 .ag-fee-box.sun .ag-fee-tiles small { display: block; margin-top: 2px; font-size: 12px; color: var(--ds-mute, #6b7068); }
+html body.v2 .ag-fee-box.sun .ag-fee-tiles small { display: block; margin-top: 2px; font-size: 13.5px; color: var(--ds-mute, #6b7068); }
 
 /* ---------- TOP：3つの園を3列に（写真・ロゴを上、文字を下） ---------- */
 @media (min-width: 961px) {

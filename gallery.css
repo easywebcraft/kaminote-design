@@ -10,10 +10,10 @@
 
 /* 見出し */
 .kg-head { text-align: center; margin-bottom: clamp(32px, 3.6vw, 48px); }
-html body.v2 .kg-en { margin: 0 0 10px; font-family: var(--ds-gothic, sans-serif) !important; font-size: 13px; font-weight: 600; letter-spacing: .28em; color: var(--ds-green-d, #a85a24); }
+html body.v2 .kg-en { margin: 0 0 10px; font-family: var(--ds-gothic, sans-serif) !important; font-size: 13.5px; font-weight: 600; letter-spacing: .28em; color: var(--ds-green-d, #a85a24); }
 html body.v2 .kg-title { margin: 0; font-family: var(--ds-mincho, serif) !important; font-weight: 500; font-size: clamp(28px, 2.7vw, 36px); line-height: 1.5; letter-spacing: .1em; color: var(--ds-ink, #2f3430); }
 .kg-title::after { content: ""; display: block; width: 36px; height: 2px; margin: 16px auto 0; border-radius: 2px; background: var(--ds-green, #e2894f); }
-html body.v2 .kg-lead { margin: 18px 0 0; font-size: 15px; line-height: 1.9; letter-spacing: .06em; color: #5b5f58; }
+html body.v2 .kg-lead { margin: 18px 0 0; font-size: 16px; line-height: 1.9; letter-spacing: .06em; color: #5b5f58; }
 
 /* 流れる帯：横スクロールできる箱。スクロールバーは見せない */
 .kg-viewport { position: relative; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; cursor: grab; outline: none; -webkit-user-select: none; user-select: none; }
@@ -31,11 +31,11 @@ html body.v2 .kg-lead { margin: 18px 0 0; font-size: 15px; line-height: 1.9; let
 /* キャプション（無い写真は出さない） */
 .kg-cap { margin: 14px 2px 0; }
 .kg-cap:empty { display: none; }
-html body.v2 .kg-cap .kg-park { display: inline-block; margin-bottom: 6px; padding: 2px 10px; border-radius: 999px; background: #fdf1e6; font-style: normal; font-size: 11.5px; font-weight: 600; letter-spacing: .06em; color: var(--ds-green-d, #a85a24); }
+html body.v2 .kg-cap .kg-park { display: inline-block; margin-bottom: 6px; padding: 2px 10px; border-radius: 999px; background: #fdf1e6; font-style: normal; font-size: 13.5px; font-weight: 600; letter-spacing: .06em; color: var(--ds-green-d, #a85a24); }
 html body.v2 .kg-cap b { display: block; font-family: var(--ds-mincho, serif) !important; font-weight: 600; font-size: 16px; letter-spacing: .06em; color: var(--ds-ink, #2f3430); }
-html body.v2 .kg-cap span { display: block; margin-top: 2px; font-size: 14px; letter-spacing: .06em; color: #4f534c; }
+html body.v2 .kg-cap span { display: block; margin-top: 2px; font-size: 16px; letter-spacing: .06em; color: #4f534c; }
 
-.kg-hint { margin: 18px 0 0; text-align: center; font-size: 12px; letter-spacing: .08em; color: #8b8d86; }
+.kg-hint { margin: 18px 0 0; text-align: center; font-size: 13.5px; letter-spacing: .08em; color: #8b8d86; }
 
 /* タブレット */
 @media (max-width: 1000px) { .kg { --kg-w: clamp(280px, 38vw, 340px); --kg-gap: 20px; } }
@@ -43,7 +43,7 @@ html body.v2 .kg-cap span { display: block; margin-top: 2px; font-size: 14px; le
 @media (max-width: 700px) {
   .kg { --kg-w: 80vw; --kg-gap: 14px; --kg-r: 16px; }
   .kg-track { padding-left: 0; }
-  html body.v2 .kg-lead { font-size: 14px; padding-inline: 20px; }
+  html body.v2 .kg-lead { font-size: 16px; padding-inline: 20px; }
 }
 
 /* ---------- 拡大表示 ---------- */
@@ -52,14 +52,14 @@ html body.v2 .kg-cap span { display: block; margin-top: 2px; font-size: 14px; le
 .kg-lb-in { position: relative; display: grid; place-items: center; width: 100%; height: 100%; padding: 64px 72px; box-sizing: border-box; }
 .kg-lb-fig { margin: 0; display: grid; justify-items: center; gap: 14px; max-width: 100%; max-height: 100%; }
 .kg-lb-fig img { display: block; max-width: 100%; max-height: calc(100vh - 180px); width: auto; height: auto; border-radius: 12px; }
-html body.v2 .kg-lb-fig figcaption { font-size: 14px; letter-spacing: .06em; color: rgba(255, 255, 255, .9); text-align: center; }
+html body.v2 .kg-lb-fig figcaption { font-size: 16px; letter-spacing: .06em; color: rgba(255, 255, 255, .9); text-align: center; }
 .kg-lb-btn { position: absolute; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid rgba(255, 255, 255, .5); border-radius: 50%; background: rgba(0, 0, 0, .35); color: #fff; font-size: 22px; line-height: 1; cursor: pointer; }
 .kg-lb-btn:hover { background: rgba(255, 255, 255, .16); }
 .kg-lb-btn:focus-visible { outline: 3px solid #ffc89a; outline-offset: 2px; }
 .kg-lb-close { top: 16px; right: 16px; }
 .kg-lb-prev { left: 16px; top: 50%; transform: translateY(-50%); }
 .kg-lb-next { right: 16px; top: 50%; transform: translateY(-50%); }
-html body.v2 .kg-lb-count { margin: 0; position: absolute; top: 28px; left: 24px; font-size: 13px; letter-spacing: .1em; color: rgba(255, 255, 255, .75); }
+html body.v2 .kg-lb-count { margin: 0; position: absolute; top: 28px; left: 24px; font-size: 13.5px; letter-spacing: .1em; color: rgba(255, 255, 255, .75); }
 html.kg-lock, html.kg-lock body { overflow: hidden; }
 @media (max-width: 700px) {
   .kg-lb-in { padding: 64px 12px 84px; }

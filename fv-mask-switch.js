@@ -13,7 +13,7 @@
   imgs.forEach(function (img) { img.dataset.orig = img.getAttribute('src'); });
 
   function srcFor(orig, key) {
-    return key === 'none' ? orig : orig.replace(/^img\//, 'img/fv-mask/' + key + '/');
+    return key === 'none' ? orig : orig.replace(/^img\//, 'img/fv-mask/' + key + '/') + '?v=2';
   }
 
   var style = document.createElement('style');

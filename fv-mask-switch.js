@@ -1,0 +1,76 @@
+// トップのFV写真の「顔の加工」を見比べるための切り替えボタン（比較用・2026-12-11）
+// そのまま／ぼかし／モザイク／スタンプ。加工済みの写真は img/fv-mask/<方式>/ にある（顔の位置は faces.json）
+// 決まったらこのファイルと index.html の読み込み1行を消し、選んだ写真を img/ に置き換える
+(function () {
+  var modes = [
+    { key: 'none', label: 'そのまま' },
+    { key: 'blur', label: 'ぼかし' },
+    { key: 'mosaic', label: 'モザイク' },
+    { key: 'stamp', label: 'スタンプ' }
+  ];
+  var imgs = Array.prototype.slice.call(document.querySelectorAll('.classic-hero .hero-slide img'));
+  if (!imgs.length) { return; }
+  imgs.forEach(function (img) { img.dataset.orig = img.getAttribute('src'); });
+
+  function srcFor(orig, key) {
+    return key === 'none' ? orig : orig.replace(/^img\//, 'img/fv-mask/' + key + '/');
+  }
+
+  var style = document.createElement('style');
+  style.textContent =
+    '.fvmask{position:fixed;left:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:4px;padding:6px;' +
+    'background:rgba(255,255,255,.96);border-radius:9999px;box-shadow:0 4px 18px rgba(0,0,0,.18);font-size:13px;line-height:1}' +
+    '.fvmask-t{padding:0 8px 0 10px;color:#555;font-weight:700;white-space:nowrap}' +
+    '.fvmask button{appearance:none;border:0;background:transparent;color:#2c6f92;font:inherit;font-weight:700;' +
+    'padding:9px 12px;border-radius:9999px;cursor:pointer;white-space:nowrap}' +
+    '.fvmask button:hover{background:#dcedf8}' +
+    '.fvmask button[aria-pressed="true"]{background:#2c6f92;color:#fff}' +
+    '@media (max-width:900px){.fvmask{left:10px;right:10px;bottom:calc(78px + env(safe-area-inset-bottom,0px));justify-content:space-between}' +
+    '.fvmask-t{padding:0 2px 0 8px;font-size:12px}.fvmask button{padding:9px 8px;font-size:12.5px}}';
+  document.head.appendChild(style);
+
+  var box = document.createElement('div');
+  box.className = 'fvmask';
+  box.setAttribute('role', 'group');
+  box.setAttribute('aria-label', 'トップ写真の顔の加工を切り替える');
+  box.innerHTML = '<span class="fvmask-t">顔の加工</span>';
+  modes.forEach(function (m) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.dataset.key = m.key;
+    b.textContent = m.label;
+    box.appendChild(b);
+  });
+  document.body.appendChild(box);
+
+  function apply(key) {
+    imgs.forEach(function (img) { img.setAttribute('src', srcFor(img.dataset.orig, key)); });
+    Array.prototype.forEach.call(box.querySelectorAll('button'), function (b) {
+      b.setAttribute('aria-pressed', b.dataset.key === key ? 'true' : 'false');
+    });
+    // アドレスに ?fv=blur などを残し、その表示のままURLを人に送れるようにする
+    try {
+      var u = new URL(location.href);
+      if (key === 'none') { u.searchParams.delete('fv'); } else { u.searchParams.set('fv', key); }
+      history.replaceState(null, '', u);
+    } catch (e) {}
+  }
+
+  box.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (b) { apply(b.dataset.key); }
+  });
+
+  var start = 'none';
+  try { start = new URL(location.href).searchParams.get('fv') || 'none'; } catch (e) {}
+  if (!modes.some(function (m) { return m.key === start; })) { start = 'none'; }
+  apply(start);
+
+  // 切り替えた時に待たされないよう、加工済みの写真を先に読み込んでおく
+  window.addEventListener('load', function () {
+    modes.forEach(function (m) {
+      if (m.key === 'none') { return; }
+      imgs.forEach(function (img) { new Image().src = srcFor(img.dataset.orig, m.key); });
+    });
+  });
+})();

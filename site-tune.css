@@ -111,9 +111,13 @@ html body .life-calendar .ev.ev-season { grid-template-columns:repeat(4,minmax(0
 .bj-ill > div { padding:22px 26px; border:1px solid #ece4d6; border-radius:20px; background:#fff; }
 .bj-ill h3 { margin:0 0 10px; font-size:16px; font-weight:700; }
 .bj-ill p { margin:0; font-size:16px; line-height:1.9; }
-.bj-ill dl { display:grid; grid-template-columns:auto 1fr; gap:8px 16px; margin:0; font-size:13.5px; line-height:1.8; }
+/* ★左の列を「auto」にしていたら、いちばん長い病名を1行に収めようと左が広がり、
+   右の説明が1〜2文字ずつの縦長になっていた。左右の幅を 2:3 に決めて折り返させる（2026-12-12） */
+.bj-ill dl { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:12px 20px; margin:0; font-size:15px; line-height:1.8; }
 .bj-ill dt { font-weight:700; }
-.bj-ill dd { margin:0; }
+.bj-ill dd { margin:0; font-size:15px; }
+/* PCでは本文の決まり（design-system.css）で説明が17pxになるので、病名もそろえる */
+@media (min-width:900px) { .bj-ill dl, .bj-ill dt { font-size:17px; } }
 .bj-fine { margin:14px 0 0; font-size:13.5px; color:#6b6e67; }
 .bj-pdf { margin:16px 0 0; }
 .bj-pdf a { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0 18px; border:1px solid #e2d6c4; border-radius:999px; background:#fff; font-size:16px; font-weight:700; text-decoration:none; }

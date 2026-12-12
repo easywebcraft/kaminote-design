@@ -320,9 +320,9 @@ body.v2 .head .gnav > a:hover, body.v2 .head .gdrop-t:hover { color: var(--ds-gr
   /* よくある質問の質問の行 */
   body.v2 :is(.ag-faq-item, .faq-item, .soft-faq-list details) summary:hover { background-color: var(--ds-green-bg); }
 
-  /* フッターのリンク：緑になり、少し右へ */
-  body.v2 .foot a { display: inline-block; }
-  body.v2 .foot a:hover { color: var(--ds-green-d) !important; transform: translateX(3px); }
+  /* フッターのリンク：色だけ変える。★前は少し右へずらしていたが、文字の左端に
+     カーソルがあると「ずれる→外れる→戻る」を繰り返して震えて見えたのでやめた（2026-12-12） */
+  body.v2 .foot a:hover { color: var(--ds-green-d) !important; }
 }
 /* 視差効果を減らす設定の方：色の変化だけ */
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: reduce) {

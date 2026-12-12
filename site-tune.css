@@ -141,3 +141,21 @@ html body .life-calendar .ev.ev-season { grid-template-columns:repeat(4,minmax(0
 .pk-gakudo { margin: 4px 0 22px !important; }
 html body.v2 .pk-gakudo .pk-pill { display: inline-flex; align-items: center; gap: 10px; padding: 10px 28px; border-radius: 999px; background: #fff; border: 1.5px solid var(--hog, #e08a3c) !important; text-decoration: none; font-weight: 700; }
 html body.v2 .pk-gakudo .pk-pill, html body.v2 .pk-gakudo .pk-pill * { color: var(--hog-d, #b4642a) !important; }
+
+/* ---------- トップページの文字と配置のずれを直す（2026-12-12 全体の確認で見つけたもの） ---------- */
+/* 1. 3つの園：真ん中の列だけ左右に余白があって幅がせまく、写真が小さく園名が16px上にずれていた。
+      列の幅を3つとも同じにし、区切り線は列のすき間の真ん中に引く */
+@media (min-width: 961px) {
+  html body.home-page .ed .ed-parks { column-gap: clamp(32px, 4vw, 60px); }
+  html body.home-page .ed .ed-park, html body.home-page .ed .ed-park:first-child, html body.home-page .ed .ed-park:last-child { padding-inline: 0; }
+  html body.home-page .ed .ed-park + .ed-park { border-left: 0; position: relative; }
+  html body.home-page .ed .ed-park + .ed-park::after { content: ""; position: absolute; top: 0; bottom: 0; left: calc(clamp(32px, 4vw, 60px) / -2); border-left: 1px solid var(--ds-line); }
+}
+/* 2. 「園の様子」の見出しだけ、ほかの見出しより大きかった（スマホ28px・ほかは22px）。ほかの見出しにそろえる */
+html body.v2.home-page .kg-title { font-size: clamp(24px, 2.6vw, 34px); letter-spacing: .08em; line-height: 1.6; }
+@media (max-width: 700px) { html body.v2.home-page .kg-title { font-size: 22px; letter-spacing: .04em; } }
+/* 3. 見出しの上の英字：「OUR DAILY LIFE」だけ本文用の17pxにされ黒っぽかった（本文を大きくする指定の除外に入っていなかった）。
+      index.html で ed-over（PHILOSOPHY と同じ印）を足して除外し、ここでは間隔だけそろえる */
+html body.v2.home-page .kg-en.ed-over { margin: 0 0 14px; }
+/* 4. 「園の詳細を見る」「くわしく見る」だけ13.5pxで、ほかの「〜を見る」（16px）より小さかった */
+html body.home-page .ed-park .ed-link, html body.home-page .tn-notice-a { font-size: 15px; }

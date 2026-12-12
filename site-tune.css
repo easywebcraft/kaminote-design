@@ -159,3 +159,21 @@ html body.v2.home-page .kg-title { font-size: clamp(24px, 2.6vw, 34px); letter-s
 html body.v2.home-page .kg-en.ed-over { margin: 0 0 14px; }
 /* 4. 「園の詳細を見る」「くわしく見る」だけ13.5pxで、ほかの「〜を見る」（16px）より小さかった */
 html body.home-page .ed-park .ed-link, html body.home-page .tn-notice-a { font-size: 15px; }
+/* 5. 園の様子：写真の列は流れ続けるので端で写真が切れる。両端をふわっと消して切れ目を目立たせない（スマホは文字が端にくっついて見えていた） */
+html body.home-page .kg-viewport { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 clamp(20px, 4vw, 64px), #000 calc(100% - clamp(20px, 4vw, 64px)), transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 clamp(20px, 4vw, 64px), #000 calc(100% - clamp(20px, 4vw, 64px)), transparent 100%); }
+
+/* 6. 見出しを真ん中そろえに統一（いつもの一日・お知らせ・見学の案内が左そろえだった） */
+html body.home-page .ed-day .ed-h.ed-center { margin-bottom: 0; }
+html body.home-page .ed-day-grid { margin-top: clamp(40px, 4.6vw, 64px); }
+html body.home-page .ed-news-head { display: block; text-align: center; padding-bottom: clamp(28px, 3vw, 40px); }
+html body.home-page .ed-news-head .ed-over { text-align: center; }
+html body.home-page .ed-news-more { margin: 0; text-align: center; }
+html body.home-page .ed-news .ed-news-more .ed-link { margin-top: 30px; }
+html body.home-page .ed-visit-in { flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 30px; }
+html body.home-page .ed-visit .ed-h { margin-bottom: 16px; }
+
+/* 7. 小さかった文字を上げる（13.5px → 14.5〜15px）：病児保育などの小さな案内の説明・フッター・PCの上のメニュー */
+html body.v2 .tn-more span { font-size: 14.5px; }
+html body .foot, html body .foot a, html body .foot li, html body .foot p, html body .foot h4, html body .foot .foot-addr { font-size: 15px; }
+html body .foot .copy, html body .foot .copy * { font-size: 14px; }
+@media (min-width: 1101px) { html body .head .gnav > a, html body .head .gdrop-t { font-size: 14.5px; } }

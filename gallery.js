@@ -158,8 +158,14 @@
     });
 
     // 開始
+    // 最初は1枚目を見出しの文字と同じ左の位置から見せる（2026-12-12。前は画面の左端で切れて始まっていた）
+    function firstPos() {  // 名前を startPos にしない（ドラッグの開始位置の変数と重なる）
+      var head = root.querySelector('.kg-head');
+      var off = head ? head.getBoundingClientRect().left - vp.getBoundingClientRect().left : 0;
+      return off > 0 ? setW - off : 0;
+    }
     function start() {
-      measure(); pos = vp.scrollLeft || 0; wrap(); apply();
+      measure(); pos = vp.scrollLeft || firstPos(); wrap(); apply();
       if (!running) { running = true; requestAnimationFrame(tick); }
     }
     if (document.readyState === 'complete') start(); else addEventListener('load', start);

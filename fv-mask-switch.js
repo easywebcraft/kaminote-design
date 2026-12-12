@@ -1,5 +1,6 @@
-// トップのFV写真の「顔の加工」を見比べるための切り替えボタン（比較用・2026-12-11）
+// トップページの人の写真の「顔の加工」を見比べるための切り替えボタン（比較用・2026-12-11、12-12 に全写真へ広げた）
 // そのまま／ぼかし／モザイク／スタンプ。加工済みの写真は img/fv-mask/<方式>/ にある（顔の位置は faces.json）
+// 人が写っていない写真（建物・部屋など）は加工していないので切り替えない
 // 決まったらこのファイルと index.html の読み込み1行を消し、選んだ写真を img/ に置き換える
 (function () {
   var modes = [
@@ -8,12 +9,17 @@
     { key: 'mosaic', label: 'モザイク' },
     { key: 'stamp', label: 'スタンプ' }
   ];
-  var imgs = Array.prototype.slice.call(document.querySelectorAll('.classic-hero .hero-slide img'));
+  var masked = ['kids-bousai', 'kids-colorplay', 'kids-farm-listen', 'kids-hog-birthday', 'kids-hog-class',
+    'kids-hog-santa', 'kids-sandbox', 'kids-sandwater', 'kids-santa-arrive', 'kids-setsubun'];
+  var imgs = Array.prototype.slice.call(document.querySelectorAll('img')).filter(function (img) {
+    var m = /^img\/([^\/?]+)\.jpg$/.exec(img.getAttribute('src') || '');
+    return m && masked.indexOf(m[1]) >= 0;
+  });
   if (!imgs.length) { return; }
   imgs.forEach(function (img) { img.dataset.orig = img.getAttribute('src'); });
 
   function srcFor(orig, key) {
-    return key === 'none' ? orig : orig.replace(/^img\//, 'img/fv-mask/' + key + '/') + '?v=2';
+    return key === 'none' ? orig : orig.replace(/^img\//, 'img/fv-mask/' + key + '/') + '?v=3';
   }
 
   var style = document.createElement('style');
@@ -32,7 +38,7 @@
   var box = document.createElement('div');
   box.className = 'fvmask';
   box.setAttribute('role', 'group');
-  box.setAttribute('aria-label', 'トップ写真の顔の加工を切り替える');
+  box.setAttribute('aria-label', '写真の顔の加工を切り替える');
   box.innerHTML = '<span class="fvmask-t">顔の加工</span>';
   modes.forEach(function (m) {
     var b = document.createElement('button');

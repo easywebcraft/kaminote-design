@@ -1,7 +1,7 @@
-// トップページの人の写真の「顔の加工」を見比べるための切り替えボタン（比較用・2026-12-11、12-12 に全写真へ広げた）
+// 人の写真の「顔の加工」を見比べるための切り替えボタン（比較用・2026-12-11 トップ、12-12 に全ページへ広げた）
 // そのまま／ぼかし／モザイク／スタンプ。加工済みの写真は img/fv-mask/<方式>/ にある（顔の位置は faces.json）
 // 人が写っていない写真（建物・部屋など）は加工していないので切り替えない
-// 決まったらこのファイルと index.html の読み込み1行を消し、選んだ写真を img/ に置き換える
+// 決まったらこのファイルと各ページの読み込み1行を消し、選んだ写真を img/ に置き換える
 (function () {
   var modes = [
     { key: 'none', label: 'そのまま' },
@@ -9,8 +9,7 @@
     { key: 'mosaic', label: 'モザイク' },
     { key: 'stamp', label: 'スタンプ' }
   ];
-  var masked = ['kids-bousai', 'kids-colorplay', 'kids-farm-listen', 'kids-hog-birthday', 'kids-hog-class',
-    'kids-hog-santa', 'kids-sandbox', 'kids-sandwater', 'kids-santa-arrive', 'kids-setsubun'];
+  var masked = ['kids-autumn', 'kids-bousai', 'kids-colorplay', 'kids-cookie', 'kids-farm-listen', 'kids-hog-birthday', 'kids-hog-class', 'kids-hog-graduation', 'kids-hog-santa', 'kids-hog-xmas', 'kids-parents', 'kids-planting', 'kids-police', 'kids-sandbox', 'kids-sandwater', 'kids-santa-arrive', 'kids-santa-baby', 'kids-setsubun', 'kids-walk', 'kids-waterplay', 'kids-xmas-costume'];
   var imgs = Array.prototype.slice.call(document.querySelectorAll('img')).filter(function (img) {
     var m = /^img\/([^\/?]+)\.jpg$/.exec(img.getAttribute('src') || '');
     return m && masked.indexOf(m[1]) >= 0;
@@ -55,6 +54,8 @@
       b.setAttribute('aria-pressed', b.dataset.key === key ? 'true' : 'false');
     });
     // アドレスに ?fv=blur などを残し、その表示のままURLを人に送れるようにする
+    // ページを移っても同じ加工で見られるよう、選んだものを覚えておく（この端末のブラウザだけ）
+    try { localStorage.setItem('kaminote-fvmask', key); } catch (e) {}
     try {
       var u = new URL(location.href);
       if (key === 'none') { u.searchParams.delete('fv'); } else { u.searchParams.set('fv', key); }
@@ -68,7 +69,7 @@
   });
 
   var start = 'none';
-  try { start = new URL(location.href).searchParams.get('fv') || 'none'; } catch (e) {}
+  try { start = new URL(location.href).searchParams.get('fv') || localStorage.getItem('kaminote-fvmask') || 'none'; } catch (e) {}
   if (!modes.some(function (m) { return m.key === start; })) { start = 'none'; }
   apply(start);
 

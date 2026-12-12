@@ -152,6 +152,7 @@
 
     var buttons = Array.prototype.slice.call(track.querySelectorAll('.kg-open'));
     track.addEventListener('click', function (e) {
+      if (root.hasAttribute('data-kg-nozoom')) return;  // トップは拡大しない（2026-12-12 松本さん：拡大の機能を外す）
       var btn = e.target.closest('.kg-open');
       if (!btn) return;
       open(buttons.indexOf(btn) % items.length, btn);

@@ -177,3 +177,6 @@ html body.v2 .tn-more span { font-size: 14.5px; }
 html body .foot, html body .foot a, html body .foot li, html body .foot p, html body .foot h4, html body .foot .foot-addr { font-size: 15px; }
 html body .foot .copy, html body .foot .copy * { font-size: 14px; }
 @media (min-width: 1101px) { html body .head .gnav > a, html body .head .gdrop-t { font-size: 14.5px; } }
+/* 8. トップの「園の様子」は写真を押しても拡大しない（2026-12-12）。虫めがねの指マークと、ホバーで少し大きくなる動きも外す */
+html body.home-page [data-kg-nozoom] .kg-open { cursor: grab; }
+html body.home-page [data-kg-nozoom] .kg-open:hover img { transform: none; }

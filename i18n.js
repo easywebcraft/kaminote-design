@@ -1488,7 +1488,12 @@
   "k1478": "太田小学校",
   "k1479": "放課後の過ごし方について<br>お気軽にご相談ください",
   "k1480": "学童について問い合わせる",
-  "k1481": "岐阜県可児市今渡1660-1"
+  "k1481": "岐阜県可児市今渡1660-1",
+  "k1482": "ページが見つかりません",
+  "k1483": "お探しのページは、移動したか、なくなった可能性があります。",
+  "k1484": "トップページへ / Home",
+  "k1485": "かみのてKIDS（可児市土田）・かみのてSMILE（可児市今渡）の2つの事業所があります。",
+  "k1486": "かみのてKIDS・SMILE のサイトを見る"
  },
  "en": {
   "k000": "This is <b>Design A</b>. The photos are stand-ins to convey the mood, and the nursery details are quoted from the current website. Text and photos will be replaced.",
@@ -2972,7 +2977,12 @@
   "k1417": "2–3 sets",
   "k1418": "Baby bottle and formula",
   "k1419": "As needed",
-  "k1420": "* Please write your child’s name on everything."
+  "k1420": "* Please write your child’s name on everything.",
+  "k1482": "Page not found",
+  "k1483": "The page you are looking for may have been moved or removed.",
+  "k1484": "Back to Home",
+  "k1485": "We have two facilities: Kaminote KIDS (Dota, Kani City) and Kaminote SMILE (Imawatari, Kani City).",
+  "k1486": "Visit the Kaminote KIDS・SMILE website"
  },
  "pt": {
   "k000": "Este é o <b>Plano A</b>. As fotos são apenas de referência, para dar a ideia, e as informações da creche foram citadas do site atual. Textos e fotos serão substituídos.",
@@ -4456,7 +4466,12 @@
   "k1417": "2 a 3 mudas",
   "k1418": "Mamadeira e leite em pó",
   "k1419": "O necessário",
-  "k1420": "* Escreva o nome da criança em todos os itens."
+  "k1420": "* Escreva o nome da criança em todos os itens.",
+  "k1482": "Página não encontrada",
+  "k1483": "A página que você procura pode ter sido movida ou removida.",
+  "k1484": "Voltar ao início",
+  "k1485": "Temos duas unidades: Kaminote KIDS (Dota, cidade de Kani) e Kaminote SMILE (Imawatari, cidade de Kani).",
+  "k1486": "Ver o site do Kaminote KIDS・SMILE"
  }
 };
 

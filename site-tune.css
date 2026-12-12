@@ -184,3 +184,14 @@ html body .foot .copy, html body .foot .copy * { font-size: 14px; }
 /* 8. トップの「園の様子」は写真を押しても拡大しない（2026-12-12）。虫めがねの指マークと、ホバーで少し大きくなる動きも外す */
 html body.home-page [data-kg-nozoom] .kg-open { cursor: grab; }
 html body.home-page [data-kg-nozoom] .kg-open:hover img { transform: none; }
+
+/* 9. 放課後等デイサイトへの案内カード（2026-12-12。デイのサイトにも同じ形で保育園への案内がある） */
+.sx-sec { padding-block: clamp(40px, 4.6vw, 60px); background: #fff; }
+.sx-card { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); align-items: center; gap: clamp(20px, 3vw, 40px); width: min(920px, calc(100% - 40px)); margin-inline: auto; padding: 18px; border: 1px solid var(--ds-line, #ece4d6); border-radius: 20px; background: #fff; color: inherit; text-decoration: none; transition: border-color .2s, transform .2s; }
+.sx-card:hover { border-color: var(--ds-green, #e2894f); transform: translateY(-2px); }
+.sx-card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; }
+html body.v2 .sx-en { display: block; margin-bottom: 6px; font-family: var(--ds-gothic, sans-serif) !important; font-size: 13.5px; font-weight: 600; letter-spacing: .22em; color: var(--ds-green-d, #a85a24); }
+html body.v2 .sx-t { margin: 0 0 8px; font-family: var(--ds-mincho, serif) !important; font-size: clamp(20px, 2vw, 24px) !important; font-weight: 500; letter-spacing: .06em; line-height: 1.5; color: var(--ds-ink, #2f3430); }
+html body.v2 .sx-d { margin: 0 0 14px; font-size: 16px; line-height: 1.9; }
+html body.v2 .sx-go { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+@media (max-width: 700px) { .sx-card { grid-template-columns: minmax(0, 1fr); } }

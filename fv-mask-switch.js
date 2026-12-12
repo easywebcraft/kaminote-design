@@ -19,7 +19,7 @@
   imgs.forEach(function (img) { img.dataset.orig = img.getAttribute('src'); });
 
   function srcFor(orig, key) {
-    return key === 'none' ? orig : orig.replace(/^img\//, 'img/fv-mask/' + key + '/') + '?v=3';
+    return key === 'none' ? orig : orig.replace(/^img\//, 'img/fv-mask/' + key + '/');  // 後ろに ?v= を付けない：CSS が img[src$="〜.jpg"] で写真ごとの切り取り位置を決めているため
   }
 
   var style = document.createElement('style');

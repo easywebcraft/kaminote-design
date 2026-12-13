@@ -1493,7 +1493,17 @@
   "k1483": "お探しのページは、移動したか、なくなった可能性があります。",
   "k1484": "トップページへ / Home",
   "k1485": "かみのてKIDS（可児市土田）・かみのてSMILE（可児市今渡）の2つの事業所があります。",
-  "k1486": "かみのてKIDS・SMILE のサイトを見る"
+  "k1486": "かみのてKIDS・SMILE のサイトを見る",
+  "k1487": "採用についてのお知らせ",
+  "k1488": "現在、新しい職員の募集はお休みしています。<br>来年度以降に再開を予定しています。",
+  "k1489": "再開のときは、このページでお知らせします。将来の応募をお考えの方の見学やご相談は、いつでも受け付けています。",
+  "k1490": "職種ごとの募集内容（前回の募集・参考）",
+  "k1491": "現在、募集はお休みしています。下の条件は前回の募集の内容で、再開のときに変わることがあります。",
+  "k1492": "現在、応募の受け付けはお休みしています（来年度以降に再開予定）。再開のときは、このページでお知らせします。",
+  "k1493": "職種ごとの応募資格や必要書類は、募集を再開するときにご案内します。",
+  "k1494": "保育士（正社員・パート）の募集は、現在お休みしています",
+  "k1495": "現在、応募の受け付けはお休みしています（来年度以降に再開予定）。見学やご相談は受け付けていますので、お気軽にお問い合わせください。",
+  "k1496": "現在、新しい職員の募集は<wbr>お休みしています。<br>来年度以降に<wbr>再開を予定しています。"
  },
  "en": {
   "k000": "This is <b>Design A</b>. The photos are stand-ins to convey the mood, and the nursery details are quoted from the current website. Text and photos will be replaced.",
@@ -2982,7 +2992,17 @@
   "k1483": "The page you are looking for may have been moved or removed.",
   "k1484": "Back to Home",
   "k1485": "We have two facilities: Kaminote KIDS (Dota, Kani City) and Kaminote SMILE (Imawatari, Kani City).",
-  "k1486": "Visit the Kaminote KIDS・SMILE website"
+  "k1486": "Visit the Kaminote KIDS・SMILE website",
+  "k1487": "About recruitment",
+  "k1488": "We are not hiring new staff at the moment.<br>We plan to resume recruiting next fiscal year or later.",
+  "k1489": "We will announce it on this page when recruiting resumes. If you are thinking of applying in the future, you are always welcome to visit or ask us.",
+  "k1490": "Conditions by position (previous recruitment, for reference)",
+  "k1491": "Recruiting is currently paused. The conditions below are from our previous recruitment and may change when we resume.",
+  "k1492": "We are not accepting applications at the moment (we plan to resume next fiscal year or later). We will announce it on this page when we resume.",
+  "k1493": "We will share the requirements and documents for each position when recruiting resumes.",
+  "k1494": "Recruiting of childcare staff (full-time / part-time) is currently paused",
+  "k1495": "We are not accepting applications at the moment (we plan to resume next fiscal year or later). Visits and questions are still welcome, so please feel free to contact us.",
+  "k1496": "We are not hiring new staff at the moment.<br>We plan to resume recruiting next fiscal year or later."
  },
  "pt": {
   "k000": "Este é o <b>Plano A</b>. As fotos são apenas de referência, para dar a ideia, e as informações da creche foram citadas do site atual. Textos e fotos serão substituídos.",
@@ -4471,7 +4491,17 @@
   "k1483": "A página que você procura pode ter sido movida ou removida.",
   "k1484": "Voltar ao início",
   "k1485": "Temos duas unidades: Kaminote KIDS (Dota, cidade de Kani) e Kaminote SMILE (Imawatari, cidade de Kani).",
-  "k1486": "Ver o site do Kaminote KIDS・SMILE"
+  "k1486": "Ver o site do Kaminote KIDS・SMILE",
+  "k1487": "Sobre as contratações",
+  "k1488": "No momento, não estamos contratando novos funcionários.<br>Pretendemos retomar as contratações a partir do próximo ano letivo.",
+  "k1489": "Avisaremos nesta página quando as contratações forem retomadas. Se você pensa em se candidatar no futuro, visitas e consultas são sempre bem-vindas.",
+  "k1490": "Condições por cargo (última seleção, para referência)",
+  "k1491": "As contratações estão pausadas no momento. As condições abaixo são da última seleção e podem mudar quando retomarmos.",
+  "k1492": "No momento, não estamos recebendo candidaturas (pretendemos retomar a partir do próximo ano letivo). Avisaremos nesta página quando retomarmos.",
+  "k1493": "Informaremos os requisitos e documentos de cada cargo quando as contratações forem retomadas.",
+  "k1494": "A contratação de educadores (tempo integral / meio período) está pausada no momento",
+  "k1495": "No momento, não estamos recebendo candidaturas (pretendemos retomar a partir do próximo ano letivo). Visitas e consultas continuam bem-vindas; fique à vontade para entrar em contato.",
+  "k1496": "No momento, não estamos contratando novos funcionários.<br>Pretendemos retomar as contratações a partir do próximo ano letivo."
  }
 };
 

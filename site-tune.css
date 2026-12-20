@@ -195,3 +195,31 @@ html body.v2 .sx-t { margin: 0 0 8px; font-family: var(--ds-mincho, serif) !impo
 html body.v2 .sx-d { margin: 0 0 14px; font-size: 16px; line-height: 1.9; }
 html body.v2 .sx-go { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
 @media (max-width: 700px) { .sx-card { grid-template-columns: minmax(0, 1fr); } }
+/* 9. 最後の行に1〜2文字だけ残る改行（例：トップ「どんな未来でも 自分の力で生きていけるよう／に」「…場合があり／ます」）をなくす（2026-12-20）
+   見出し・ボタン・箇条書き・表など短い文：行の長さをそろえる（balance）
+   長い本文：最後の行が短くなりすぎないように折る（pretty）。どちらも対応していない古いブラウザでは今まで通り
+   ★word-break: auto-phrase（文節で折る）は使わない。「じぶんでのじかん」を1つの文節とみなし、幅が足りないと「じぶんでのじか／ん」になった */
+html body { text-wrap: pretty; }
+html body :is(h1, h2, h3, h4, h5, summary, dt, dd, th, td, li, small, figcaption, label, button, .page-fv-lead, .page-fv-eyebrow,
+  [class*="btn"], [class*="button"], .pk-pill, .ag-outline, .ag-solid, .ed-link, .home-text-link) {
+  text-wrap: balance;
+}
+/* 9b. 点検で残った箇所（2026-12-20）
+   ・カードの中の短い説明文（リンクの中の文、理念の3ステップ）も行の長さをそろえる
+   ・ページ上部の説明文：パソコン用の改行（<br>）がスマホでは「…していま／す。」の原因になるので、スマホでは改行を使わず自然に折る
+   ・見出し「じぶんでのじかん」などは文節で折ると1文節が枠からはみ出し「じぶんでのじか／ん」になるので、カードの小見出しは普通に折る
+   ・園の数字（開所時間・対象年齢・申込先）：3つ横並びだと開所時間の枠が狭く「（土・／祝）」と割れるので、開所時間だけ1段目に広く置き、残り2つを2段目に並べる */
+html body :is(a p, .pz-step p, .page-fv-lead) { text-wrap: balance; }
+@media (max-width: 600px) { html body .page-fv-lead br { display: none; } }
+html body.v2 :is(.life-activity, .life-season) h3 { word-break: normal; }
+html body.v2 .pk-stats { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); row-gap: 14px; }
+html body.v2 .pk-stats li:first-child { grid-column: 1 / -1; padding-bottom: 14px; border-bottom: 1px solid rgba(80, 90, 70, .18); }
+html body.v2 .pk-stats li:nth-child(2) { border-left: 0; }
+/* 料金表：金額が「2,500／円」と割れないよう、金額の列は空白・かっこの前でだけ折る */
+@media (max-width: 600px) { html body.v2 .bj-items-t td:last-child { word-break: keep-all; overflow-wrap: anywhere; } }
+/* 方針ページ下の3つのリンク：タブレット幅で3列だと1行3文字まで縮むので、1列に並べる */
+@media (min-width: 701px) and (max-width: 1080px) { html body .policy-related-grid { grid-template-columns: minmax(0, 1fr); max-width: 640px; margin-inline: auto; } }
+/* トップの「どんな未来でも 自分の力で生きていけるように」：空白のところで改行して2行にする（日本語表示のときだけ。英語などは普通に折る） */
+html:lang(ja) body #ed-intro-t { word-spacing: 100vw; }
+/* 生活ページ「じぶんでのじかん」：スマホのカード幅にわずかに入らず2行になるので、スマホでは字間を詰めて1行に収める */
+@media (max-width: 480px) { html body.v2 .life-activity h3 { letter-spacing: 0; font-size: 16px; } }
